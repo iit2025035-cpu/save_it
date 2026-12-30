@@ -25,6 +25,8 @@ Whether you're joining us for the first time or returning from December, we're e
 | Krish Kinger | [@KRISHH-33](https://github.com/KRISHH-33) | Quick Entry | Give `#category` tags autocomplete suggestions as the user types, and a quick typo fallback so that unrecognized tags don't silently go into other. |
 | Riddhi Lahoti | [@riddhilahoti-12](https://github.com/riddhilahoti-12) | Spending Caps | Add a smart safety brake that spots unusually fast spending, pauses runaway loops, and automatically switches non-urgent tasks to a cheaper model so your budget lasts without breaking your app|
 | Sanvi Chavan | [@sanvichavan115-png](https://github.com/sanvichavan115-png) | IOUs with Friends | It is uncomfortable for many people to remind friends to pay the money they owe. So it would be better to add a feature for IOUs with friends where it automatically sends reminder to friends after a small time period eg. 2 days, 5 days, etc.|
+
+| Jay katariya | [@winbycode-git]) | Home Dashboard more creative | i thing home page is good but there is little bit changes so that it look better than previous like everything are in seaprate catregory and brnach so that dashboard look cleaner |
 ---
 
 ## 🌟 Previous Contributors
