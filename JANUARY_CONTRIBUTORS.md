@@ -25,7 +25,7 @@ Whether you're joining us for the first time or returning from December, we're e
 | Krish Kinger | [@KRISHH-33](https://github.com/KRISHH-33) | Quick Entry | Give `#category` tags autocomplete suggestions as the user types, and a quick typo fallback so that unrecognized tags don't silently go into other. |
 | Riddhi Lahoti | [@riddhilahoti-12](https://github.com/riddhilahoti-12) | Spending Caps | Add a smart safety brake that spots unusually fast spending, pauses runaway loops, and automatically switches non-urgent tasks to a cheaper model so your budget lasts without breaking your app|
 | Sanvi Chavan | [@sanvichavan115-png](https://github.com/sanvichavan115-png) | IOUs with Friends | It is uncomfortable for many people to remind friends to pay the money they owe. So it would be better to add a feature for IOUs with friends where it automatically sends reminder to friends after a small time period eg. 2 days, 5 days, etc.|
-| Ritesh Sambad | [@iit2025035-cpu](https://github.com/iit2025035-cpu) | Transaction Delete & Undo | If person had make wrong tap which loses the record and affects stats and balance instead we show an undo snackbar for few seconds and keep deleted items in recently deleted section for 30 days in this time period transaction can be restore |
+| iit2025035-cpu | [@save_it](https://github.com/save_it) | Transaction Delete & Undo | If person had make wrong tap which loses the record and affects stats and balance instead we show an undo snackbar for few seconds and keep deleted items in recently deleted section for 30 days in this time period transaction can be restore |
 ---
 
 ## 🌟 Previous Contributors
